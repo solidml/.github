@@ -2,17 +2,25 @@
 
 ### Solidity and Machine Learning Reference Zone
 
-> Part of the [Professor Codephreak](https://github.com/Professor-Codephreak) ecosystem — 131 repositories linking machine learning to cryptocurrency tooling and vice versa. Much of the code is currently private and will be revealed with the vision over time.
+> Part of the [Professor Codephreak](https://github.com/Professor-Codephreak) ecosystem — 135 repositories linking machine learning to cryptocurrency tooling and vice versa. Much of the code is currently private and will be revealed with the vision over time.
 
 ---
 
 ## What This Is
 
-solidml is the definitive Solidity + ML reference — 131 repositories at the intersection of smart contract development and machine learning. This is the largest collection linking on-chain contract engineering with off-chain AI, covering everything from ML-optimized gas patterns to AI-generated Solidity to oracle-fed ML models.
+solidml is the definitive Solidity + ML reference — 135 repositories at the intersection of smart contract development and machine learning. This is the largest collection linking on-chain contract engineering with off-chain AI, covering everything from ML-optimized gas patterns to AI-generated Solidity to oracle-fed ML models.
 
 ## Domain
 
 **Solidity + ML:** Smart contract patterns, ML-optimized gas, AI contract generation, oracle integration, DeFi ML strategies, Solidity security with AI, automated testing, contract verification
+
+## Guides
+
+- **[Agentic development](https://github.com/solidml/.github/blob/main/agenticdevelopment.md):** build smart contracts with AI agents, and agents that use them safely. Includes a full section on Injective.
+
+## Injective
+
+Forks of the official SDKs: [injective-ts](https://github.com/solidml/injective-ts) (TypeScript) | [sdk-python](https://github.com/solidml/sdk-python) (Python) | [sdk-go](https://github.com/solidml/sdk-go) (Go)
 
 ## Related Organizations
 
