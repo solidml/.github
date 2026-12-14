@@ -20,7 +20,7 @@ solidml is the definitive Solidity + ML reference — 135 repositories at the in
 
 ## Injective
 
-Forks of the official SDKs: [injective-ts](https://github.com/solidml/injective-ts) (TypeScript) | [sdk-python](https://github.com/solidml/sdk-python) (Python) | [sdk-go](https://github.com/solidml/sdk-go) (Go)
+Official SDKs, forked here for reference: [injective-ts](https://github.com/solidml/injective-ts) (TypeScript) | [sdk-python](https://github.com/solidml/sdk-python) (Python) | [sdk-go](https://github.com/solidml/sdk-go) (Go)
 
 ## Related Organizations
 

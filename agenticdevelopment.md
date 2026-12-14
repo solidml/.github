@@ -157,7 +157,9 @@ Set a limit per payment and per day in your own code before an agent pays by its
 
 ### SDKs
 
-| Language | Original | solidml fork |
+solidml forked Injective's three SDKs for reference. Install and report issues through the originals.
+
+| Language | Original | Reference fork |
 |---|---|---|
 | TypeScript | [injective-ts](https://github.com/InjectiveLabs/injective-ts) | [solidml/injective-ts](https://github.com/solidml/injective-ts) |
 | Python | [sdk-python](https://github.com/InjectiveLabs/sdk-python) | [solidml/sdk-python](https://github.com/solidml/sdk-python) |
