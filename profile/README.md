@@ -24,7 +24,7 @@ Official SDKs, forked here for reference: [injective-ts](https://github.com/soli
 
 ## Related Organizations
 
-[S-M-A-I-R-T](https://github.com/S-M-A-I-R-T) (Solidity ML) | [pyeth](https://github.com/pyeth) (Python EVM) | [DeltaVML](https://github.com/DeltaVML) (ML stack)
+[pyeth](https://github.com/pyeth) (Python EVM) | [DeltaVML](https://github.com/DeltaVML) (ML stack)
 
 ---
 
